@@ -665,3 +665,70 @@ tbody tr:hover {
     }
 
 }
+
+
+/* JAVASCRIPT CHART */
+
+.chart-bars {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    height: 220px;
+    width: 100%;
+    padding: 15px 5px;
+    gap: 12px;
+}
+
+.chart-column {
+    flex: 1;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+}
+
+.chart-bar {
+    width: 100%;
+    max-width: 38px;
+    min-height: 5px;
+    border-radius: 7px 7px 2px 2px;
+    background: linear-gradient(
+        180deg,
+        #a49aff,
+        #6556e8
+    );
+    box-shadow: 0 0 18px rgba(130,117,255,.2);
+    animation: growBar 1s ease forwards;
+    transition: .3s;
+}
+
+.chart-bar:hover {
+    filter: brightness(1.4);
+}
+
+.chart-column span {
+    font-size: 9px;
+    color: #858da3;
+}
+
+.current-date {
+    color: #858da3;
+    font-size: 11px;
+    margin-top: 12px;
+}
+
+@keyframes growBar {
+    from {
+        opacity: 0;
+        transform: scaleY(.1);
+        transform-origin: bottom;
+    }
+
+    to {
+        opacity: 1;
+        transform: scaleY(1);
+        transform-origin: bottom;
+    }
+}

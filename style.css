@@ -919,3 +919,15 @@ a:focus-visible {
         transition-duration: 0.01ms !important;
     }
 }
+
+.live-clock {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #8fa8ff;
+    padding: 10px 16px;
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px;
+    background: rgba(255,255,255,0.04);
+    font-variant-numeric: tabular-nums;
+}

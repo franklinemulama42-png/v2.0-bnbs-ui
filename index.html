@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090b12">
+
+    <title>NEXUS | Command Center</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <div class="logo-icon">N</div>
+                <span>NEXUS</span>
+            </div>
+
+            <div class="menu-label">MAIN MENU</div>
+
+            <nav class="navigation">
+
+                <a href="#" class="nav-link active">
+                    <svg viewBox="0 0 24 24">
+                        <rect x="3" y="3" width="8" height="8" rx="2"/>
+                        <rect x="13" y="3" width="8" height="5" rx="2"/>
+                        <rect x="13" y="10" width="8" height="11" rx="2"/>
+                        <rect x="3" y="13" width="8" height="8" rx="2"/>
+                    </svg>
+                    <span>Overview</span>
+                </a>
+
+                <a href="#" class="nav-link">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M3 3v18h18"/>
+                        <path d="m7 14 4-4 4 3 6-7"/>
+                    </svg>
+                    <span>Analytics</span>
+                </a>
+
+                <a href="#" class="nav-link">
+                    <svg viewBox="0 0 24 24">
+                        <rect x="3" y="4" width="18" height="16" rx="2"/>
+                        <path d="M7 8h10M7 12h10M7 16h6"/>
+                    </svg>
+                    <span>Projects</span>
+                </a>
+
+                <a href="#" class="nav-link">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                        <circle cx="9" cy="7" r="4"/>
+                        <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                    </svg>
+                    <span>Customers</span>
+                </a>
+
+            </nav>
+
+            <div class="menu-label">PREFERENCES</div>
+
+            <nav class="navigation">
+
+                <a href="#" class="nav-link">
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="3"/>
+                        <path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.7a8 8 0 0 1-2 .8l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-2-.8l-1.7.7-1.4-2.4 1.4-1.1a8 8 0 0 1 0-2.1l-1.4-1.1 1.4-2.4 1.7.7a8 8 0 0 1 2-.8l.3-1.8h2.8l.3 1.8a8 8 0 0 1 2 .8l1.7-.7 1.4 2.4-1.4 1.1a8 8 0 0 1 0 2.1z"/>
+                    </svg>
+                    <span>Settings</span>
+                </a>
+
+                <a href="#" class="nav-link">
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M9.5 9a2.5 2.5 0 1 1 4.5 1.5c-1.5 1.5-2 2-2 3.5"/>
+                        <path d="M12 17h.01"/>
+                    </svg>
+                    <span>Help Center</span>
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="profile-avatar">F</div>
+                <div class="profile-info">
+                    <strong>Administrator</strong>
+                    <small>Premium Account</small>
+                </div>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOPBAR -->
+            <header class="topbar">
+
+                <div class="breadcrumb">
+                    <span>Workspace</span>
+                    <span>/</span>
+                    <strong>Overview</strong>
+                </div>
+
+                <div class="topbar-actions">
+
+                    <button class="icon-button" aria-label="Search">
+                        <svg viewBox="0 0 24 24">
+                            <circle cx="11" cy="11" r="7"/>
+                            <path d="m20 20-4-4"/>
+                        </svg>
+                    </button>
+
+                    <button class="icon-button" aria-label="Notifications">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/>
+                            <path d="M10 21h4"/>
+                        </svg>
+                    </button>
+
+                    <button class="user-button">
+                        <span>F</span>
+                        <strong>Frankline</strong>
+                    </button>
+
+                </div>
+
+            </header>
+
+
+            <!-- DASHBOARD -->
+            <section class="dashboard-content">
+
+                <div class="welcome-section">
+                    <div>
+                        <p class="eyebrow">COMMAND CENTER</p>
+                        <h1>Welcome back, Frankline.</h1>
+                        <p class="subtitle">
+                            Here's what's happening with your workspace today.
+                        </p>
+                    </div>
+
+                    <button class="primary-button">
+                        + Create Project
+                    </button>
+                </div>
+
+
+                <!-- STATISTICS -->
+                <div class="stats-grid">
+
+                    <article class="stat-card">
+                        <p>Total Revenue</p>
+                        <h2>$24,680</h2>
+                        <span class="positive">+12.8% this month</span>
+                    </article>
+
+                    <article class="stat-card">
+                        <p>Active Projects</p>
+                        <h2>28</h2>
+                        <span class="positive">+4 this month</span>
+                    </article>
+
+                    <article class="stat-card">
+                        <p>Total Customers</p>
+                        <h2>1,284</h2>
+                        <span class="positive">+8.4% this month</span>
+                    </article>
+
+                    <article class="stat-card">
+                        <p>Conversion Rate</p>
+                        <h2>68.9%</h2>
+                        <span class="positive">+5.2% this month</span>
+                    </article>
+
+                </div>
+
+
+                <!-- ANALYTICS -->
+                <div class="content-grid">
+
+                    <section class="panel analytics-panel">
+
+                        <div class="panel-header">
+                            <div>
+                                <h3>Performance Overview</h3>
+                                <p>Revenue performance over time</p>
+                            </div>
+
+                            <select aria-label="Chart period">
+                                <option>Last 7 days</option>
+                                <option>Last 30 days</option>
+                                <option>Last 90 days</option>
+                            </select>
+                        </div>
+
+                        <div class="chart-placeholder">
+                            <div class="chart-message">
+                                Analytics chart will appear here.
+                            </div>
+                        </div>
+
+                    </section>
+
+
+                    <!-- ACTIVITY -->
+                    <section class="panel activity-panel">
+
+                        <div class="panel-header">
+                            <div>
+                                <h3>Recent Activity</h3>
+                                <p>Latest workspace updates</p>
+                            </div>
+                        </div>
+
+                        <div class="activity-item">
+                            <div class="activity-dot"></div>
+                            <div>
+                                <strong>New project created</strong>
+                                <p>Website Redesign</p>
+                                <small>2 minutes ago</small>
+                            </div>
+                        </div>
+
+                        <div class="activity-item">
+                            <div class="activity-dot"></div>
+                            <div>
+                                <strong>New customer added</strong>
+                                <p>Customer #1284</p>
+                                <small>35 minutes ago</small>
+                            </div>
+                        </div>
+
+                        <div class="activity-item">
+                            <div class="activity-dot"></div>
+                            <div>
+                                <strong>Report generated</strong>
+                                <p>Monthly Performance</p>
+                                <small>1 hour ago</small>
+                            </div>
+                        </div>
+
+                        <div class="activity-item">
+                            <div class="activity-dot"></div>
+                            <div>
+                                <strong>System updated</strong>
+                                <p>Workspace settings</p>
+                                <small>3 hours ago</small>
+                            </div>
+                        </div>
+
+                    </section>
+
+                </div>
+
+
+                <!-- PROJECT TABLE -->
+                <section class="panel projects-panel">
+
+                    <div class="panel-header">
+                        <div>
+                            <h3>Recent Projects</h3>
+                            <p>Track your latest projects</p>
+                        </div>
+
+                        <a href="#">View all</a>
+                    </div>
+
+                    <div class="table-wrapper">
+
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>PROJECT</th>
+                                    <th>OWNER</th>
+                                    <th>STATUS</th>
+                                    <th>PROGRESS</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td>Website Redesign</td>
+                                    <td>Frankline</td>
+                                    <td><span class="status active-status">In Progress</span></td>
+                                    <td>75%</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Mobile Application</td>
+                                    <td>Development Team</td>
+                                    <td><span class="status pending-status">Pending</span></td>
+                                    <td>35%</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Marketing Campaign</td>
+                                    <td>Marketing Team</td>
+                                    <td><span class="status completed-status">Completed</span></td>
+                                    <td>100%</td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                    </div>
+
+                </section>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
